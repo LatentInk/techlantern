@@ -825,3 +825,4 @@ fs.writeFileSync(`${out}/feed.xml`,'<?xml version="1.0" encoding="UTF-8"?><rss v
 fs.appendFileSync(`${out}/style.css`,'.cover-credit{max-width:1000px;margin:-25px auto 38px;font-size:12px;color:var(--muted)}.cover-credit a{text-decoration:underline}.archive-note{font-size:13px;color:var(--muted);max-width:800px;margin-bottom:24px}');
 console.log(JSON.stringify({articles:articles.map(a=>({title:a.title,category:a.category,words:a.words,sources:a.sources.length})),output:path.resolve(out)},null,2));
 
+fs.writeFileSync(`${out}/googlebb1cc98f128c1917.html`, 'google-site-verification: googlebb1cc98f128c1917.html');
